@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:28:19",
-  "default_date": "2026-12-03",
+  "generated_at": "2026-12-04T17:13:37",
+  "default_date": "2026-12-04",
   "modes": [
     {
       "id": "yege",
@@ -12354,6 +12354,19 @@
     },
     {
       "date": "2026-12-03",
+      "market": {
+        "market_status": "需补充 market.csv",
+        "main_sectors": [
+          "暂无板块轮动数据"
+        ],
+        "risk_level": "中",
+        "operation_tone": "控制仓位，只等买点"
+      },
+      "entries": [],
+      "candidates": []
+    },
+    {
+      "date": "2026-12-04",
       "market": {
         "market_status": "需补充 market.csv",
         "main_sectors": [
